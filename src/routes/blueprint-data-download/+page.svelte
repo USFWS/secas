@@ -64,7 +64,7 @@
 				>
 					Download Caribbean only
 				</Button>
-				<div class="text-center text-sm text-muted-foreground">(~20 MB .zip)</div>
+				<div class="text-center text-sm text-muted-foreground">(~22 MB .zip)</div>
 			</div>
 		</div>
 		<p class="mt-12">
