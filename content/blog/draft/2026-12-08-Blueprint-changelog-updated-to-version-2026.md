@@ -11,7 +11,7 @@ hero:
   caption: >-
     Among other information, the <a href="https://secassoutheast.org/pdf/Southeast_Blueprint_Changelog.pdf">Southeast Blueprint changelog</a> includes high-level summaries and detailed descriptions of the changes made to the indicators used in each new version.
 ---
-The Southeast Conservation Blueprint changelog has been updated to capture what changed from Blueprint 2025 to 2026! You can [find it on the SECAS website](pdf/Southeast_Blueprint_Changelog.pdf), and it's also been added to [the Blueprint data download package](/blueprint-data-download/).
+The Southeast Conservation Blueprint changelog has been updated to capture what changed from Blueprint 2025 to 2026! You can [find it on the SECAS website](/pdf/Southeast_Blueprint_Changelog.pdf), and it's also been added to [the Blueprint data download package](/blueprint-data-download/).
 
 A changelog is intended to document the major changes made in a new version of a project or software program. We maintain a changelog for the Blueprint to record what we changed from one version to the next, and why. When SECAS staff update the Blueprint, we talk a lot about the big improvements—like adding a Gulf marine birds indicator or overhauling fire frequency. But we also make lots of smaller adjustments that may not make the highlight reel, but are still important to remember, and the changelog gives us a place to write it all down. After more than 10 years of maintaining the Southeast Blueprint (even longer than that for some of the subregional precursors, like the South Atlantic Blueprint), there's a lot to keep track of!
 
